@@ -12,7 +12,6 @@ Planned Changes:
 - Add various mod support for more rounds if plausible.
 - Potentially rewrite to be less agonizing.
 - Add Musket Balls to it.
-- Increase ways it can spawn to make it not Merchant or Backpack only.
 
 ## Armor Patch Kit
 
@@ -23,8 +22,6 @@ Another Ace mod fork, this time to rebalance it for modern Hideous Destructor ch
 
 Planned Changes:
 - Add Hideous Helmet support.
-- Allow finding patches some other way.
-- Increase ways it can spawn to make it not Merchant or Backpack only.
 - Potential HEV Suit and Corporate Armor support?
 
 ## Logistics Bag
