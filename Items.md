@@ -27,6 +27,10 @@ Planned Changes:
 - Increase ways it can spawn to make it not Merchant or Backpack only.
 - Potential HEV Suit and Corporate Armor support?
 
+## Logistics Bag
+
+A new backpack that allows you to hold various Universal Reloader materials, Armor Patch Kit patches and reloaders with ease to make managing both the APK and URL to be more feasible without over encumbering yourself.
+
 ## Defibrillator
 
 A brand new item, allowing you to revive your friends in Power of Friendship via batteries without everyone needing to be there. Currently still WIP!
