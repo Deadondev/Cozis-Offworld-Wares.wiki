@@ -1,29 +1,3 @@
-## Universal Reloader
-
-We've forked the Universal Reloader for use with Cozi's Offworld Wares and to upkeep it as time continues, current changes are:
-
-- Changing 9mm NDM to use Plastic instead of brass, making it much more feasible to make.
-- Made .45 ACP cheaper.
-- Allowed the materials to drop in normal gameplay via Trites.
-
-Planned Changes:
-- Tweak most of the recipes for it.
-- Add 7mm Recast Support.
-- Add various mod support for more rounds if plausible.
-- Potentially rewrite to be less agonizing.
-- Add Musket Balls to it.
-
-## Armor Patch Kit
-
-Another Ace mod fork, this time to rebalance it for modern Hideous Destructor changes to allow us to still feasibly use it. Current changes are:
-
-- Allow Garrison Armor to be repaired to 144 durability.
-- Decrease weight of patches drastically.
-
-Planned Changes:
-- Add Hideous Helmet support.
-- Potential HEV Suit and Corporate Armor support?
-
 ## Logistics Bag
 
 A new backpack that allows you to hold various Universal Reloader materials, Armor Patch Kit patches and reloaders with ease to make managing both the APK and URL to be more feasible without over encumbering yourself.
