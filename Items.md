@@ -17,3 +17,6 @@ Current rations:
 - Hardtack, an old piece of dough that's not too beneficial to your stomach or your taste buds.
 - Ole' Rum, a bottle of old rum blessed by Magician Jim himself! Helps you heal by giving you blues, at a cost though...
 - Holy Hardtack, your old piece of hardtack dunked in some of Magician Jim's rum, similar effects to the Ole' Rum, but substantially less potent. And fun.
+
+## Drugs
+- Cleanser, a drug mainly for zerk addicts and marines who can't handle their combat stims. Forcefully cleans your system out and makes you vomit a ton of blood! works really well at sobering up or skipping zerk comedown.
